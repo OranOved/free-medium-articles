@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://medium\\.com(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://\\1.medium.com\\2"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://([^.]+)\\.medium\\.com(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://towardsdatascience.com\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://towardsdatascience\\.com(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://hackernoon.com\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://hackernoon\\.com(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://levelup.gitconnected.com\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://levelup\\.gitconnected\\.com(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://betterprogramming.pub\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://betterprogramming\\.pub(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://javascript.plainenglish.io\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://javascript\\.plainenglish\\.io(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://python.plainenglish.io\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://python\\.plainenglish\\.io(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://aws.plainenglish.io\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://aws\\.plainenglish\\.io(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://blog.devgenius.io\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://blog\\.devgenius\\.io(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://codeburst.io\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://codeburst\\.io(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://uxplanet.org\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://uxplanet\\.org(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://proandroiddev.com\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://proandroiddev\\.com(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://freedium.cfd/https://itnext.io\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://itnext\\.io(/.*)",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]

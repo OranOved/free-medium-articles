@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selective Freedium Redirector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="title">
+        <h1>Selective Freedium Redirector</h1>
+        <p class="subtitle">Privacy-first Medium article redirector</p>
+      </div>
+    </div>
+
+    <!-- Main Toggle -->
+    <div class="main-toggle">
+      <div class="toggle-info">
+        <h2>Redirect Status</h2>
+        <p id="status-text" class="status-description">Redirecting Medium articles to Freedium</p>
+      </div>
+      <div class="toggle-container">
+        <label class="toggle-switch">
+          <input type="checkbox" id="main-toggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Statistics -->
+    <div class="stats-section">
+      <div class="stat-item">
+        <span class="stat-number" id="domain-count">14</span>
+        <span class="stat-label">Protected Domains</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="custom-count">0</span>
+        <span class="stat-label">Custom Domains</span>
+      </div>
+    </div>
+
+    <!-- Domain Management Section -->
+    <div class="section">
+      <h3>Domain Management</h3>
+      
+      <!-- Add Custom Domain -->
+      <div class="add-domain">
+        <div class="input-group">
+          <input type="text" id="domain-input" placeholder="example.com or *.example.com" maxlength="100">
+          <button id="add-domain-btn" class="btn-primary">Add</button>
+        </div>
+        <p class="help-text">Add custom Medium publications or domains to redirect</p>
+      </div>
+
+      <!-- Custom Domains List -->
+      <div id="custom-domains-list" class="domains-list">
+        <!-- Custom domains will be populated here -->
+      </div>
+
+      <!-- Default Domains (Collapsible) -->
+      <div class="default-domains">
+        <button id="toggle-default-domains" class="toggle-btn">
+          <span>View Default Domains</span>
+          <svg class="chevron" width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div id="default-domains-list" class="domains-list collapsed">
+          <!-- Default domains will be populated here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-links">
+        <a href="#" id="privacy-link" class="footer-link">Privacy Policy</a>
+        <a href="#" id="help-link" class="footer-link">Help</a>
+      </div>
+      <p class="version">v1.0.0</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

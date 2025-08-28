@@ -1,0 +1,21 @@
+# Chrome Extension Development
+_metadata/
+*.crx
+*.pem
+
+# Build artifacts
+build/
+dist/
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*~
